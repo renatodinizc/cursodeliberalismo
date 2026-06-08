@@ -40,14 +40,25 @@ Paths are relative, so the site works locally, on a GitHub project Pages URL, an
 
 ## Visual identity
 
-Editorial / political-pamphlet feel.
+Contemplative editorial. Warm cream paper, deep plum accent, near-black text.
 
-- Background: warm white paper (`#faf8f5`)
-- Text: warm charcoal (`#2a2522`)
-- Accent: oxblood red (`#a01818`)
-- Single red line on the subway map
+- Background: warm cream (`#fbf6f0`)
+- Text: near-black (`#1f1a1c`)
+- Accent: deep plum (`#5c3a4f`) — wine-dark sea, used sparingly on links, rules, and the subway-map line
+- Display: Source Serif 4. Body UI: Inter. Body prose: Source Serif 4.
 
-Light and dark palettes. Mode toggle persists in `localStorage`.
+Light and dark palettes. Dark mode is a warm-shifted separate palette, not an inversion. Mode toggle persists in `localStorage`.
+
+The palette is the output of a research round across Aeon, Lapham's Quarterly,
+The Marginalian, Gwern.net, Robin Sloan, Maggie Appleton, Dense Discovery, and
+the Brazilian literary tradition (Revista piauí, Quatro Cinco Um, Serrote). Two
+constraints shaped the choice:
+
+- The content is contemplative (Frankl, Estoicismo, autotelia), not polemical.
+  Color belongs on links and rules only — not on headings or paragraphs.
+- In a Brazilian political context, red signals the Workers' Party (PT) and
+  green/yellow signal Bolsonarismo. For a liberalism course, both readings
+  are noise we don't want. Plum sidesteps both.
 
 ## Content provenance
 

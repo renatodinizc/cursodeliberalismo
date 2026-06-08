@@ -1,5 +1,8 @@
-/* Theme: editorial / political-pamphlet identity. Warm white paper,
-   oxblood-red accent, warm charcoal text. Single red line on the map. */
+/* Theme: Crepúsculo — warm cream paper, deep plum accent, near-black text.
+   Chosen after a research round (Aeon, Lapham's, Marginalian, Gwern,
+   Maggie Appleton, Robin Sloan, Dense Discovery — see README) to fit the
+   contemplative tone of the content (Frankl, Estoicismo, autotelia) without
+   the political baggage that red or green carry in a Brazilian context. */
 
 @font-face {
   font-family: "Inter";
@@ -27,7 +30,7 @@
 }
 
 :root {
-  --font-display: "Inter", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  --font-display: "Source Serif 4", "Iowan Old Style", Georgia, serif;
   --font-body: "Inter", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
   --font-serif:
     "Source Serif 4", "Iowan Old Style", "Apple Garamond", Georgia,
@@ -39,59 +42,50 @@
   --track-logo: 0.02em;
   --line-width: 10;
 
-  /* Light palette — warm paper, oxblood red, warm charcoal */
-  --color-bg: #faf8f5;
-  --color-bg-soft: #f2ede4;
-  --color-fg: #2a2522;
-  --color-fg-soft: #7a6f68;
-  --color-border: #e8e2da;
-  --color-accent: #a01818;
-  --color-on-accent: #faf8f5;
-  --color-link: #8a1414;
-  --color-link-hover: #c01818;
-  --color-link-underline: rgba(138, 20, 20, 0.35);
-  --color-code-bg: #f2ede4;
-  --color-code-fg: #2a2522;
-
-  --color-line: #a01818; /* single subway line — oxblood */
+  /* Light — warm cream paper + deep plum accent */
+  --color-bg: #fbf6f0;
+  --color-bg-soft: #ede4d8;
+  --color-fg: #1f1a1c;
+  --color-fg-soft: #6e5d63;
+  --color-border: #ddd0c9;
+  --color-accent: #5c3a4f;
+  --color-on-accent: #fbf6f0;
+  --color-link: #5c3a4f;
+  --color-link-hover: #8a5c75;
+  --color-link-underline: rgba(92, 58, 79, 0.4);
+  --color-code-bg: #ede4d8;
+  --color-code-fg: #1f1a1c;
+  --color-line: #5c3a4f;
 
   --shadow-card:
-    0 1px 1px hsl(20deg 20% 10% / 0.04), 0 2px 2px hsl(20deg 20% 10% / 0.04),
-    0 4px 4px hsl(20deg 20% 10% / 0.04), 0 8px 8px hsl(20deg 20% 10% / 0.04);
+    0 1px 1px hsl(310deg 20% 10% / 0.04), 0 2px 2px hsl(310deg 20% 10% / 0.04),
+    0 4px 4px hsl(310deg 20% 10% / 0.04), 0 8px 8px hsl(310deg 20% 10% / 0.04);
   --shadow-card-hover:
-    0 2px 2px hsl(20deg 20% 10% / 0.06), 0 4px 4px hsl(20deg 20% 10% / 0.06),
-    0 8px 8px hsl(20deg 20% 10% / 0.06), 0 16px 20px hsl(20deg 20% 10% / 0.06);
-  --surface-highlight: inset 0 1px 0 hsl(30deg 60% 99% / 0.7);
+    0 2px 2px hsl(310deg 20% 10% / 0.06), 0 4px 4px hsl(310deg 20% 10% / 0.06),
+    0 8px 8px hsl(310deg 20% 10% / 0.06), 0 16px 20px hsl(310deg 20% 10% / 0.06);
+  --surface-highlight: inset 0 1px 0 hsl(20deg 60% 99% / 0.7);
 }
 
 [data-mode="dark"] {
-  --color-bg: #1a1816;
-  --color-bg-soft: #252220;
-  --color-fg: #f0ebe4;
-  --color-fg-soft: #a8a098;
-  --color-border: #3a3530;
-  --color-accent: #d44545;
-  --color-on-accent: #1a1816;
-  --color-link: #e07070;
-  --color-link-hover: #f08585;
-  --color-link-underline: rgba(212, 69, 69, 0.4);
-  --color-code-bg: #252220;
-  --color-code-fg: #d44545;
-
-  --color-line: #d44545;
-
-  --shadow-card:
-    0 1px 1px hsl(0deg 0% 0% / 0.3), 0 2px 2px hsl(0deg 0% 0% / 0.22),
-    0 4px 4px hsl(0deg 0% 0% / 0.16), 0 8px 8px hsl(0deg 0% 0% / 0.1);
-  --shadow-card-hover:
-    0 2px 2px hsl(0deg 0% 0% / 0.35), 0 4px 4px hsl(0deg 0% 0% / 0.25),
-    0 8px 8px hsl(0deg 0% 0% / 0.2), 0 16px 20px hsl(0deg 0% 0% / 0.15);
-  --surface-highlight: inset 0 1px 0 hsl(0deg 0% 100% / 0.04);
+  --color-bg: #1c171c;
+  --color-bg-soft: #2a232a;
+  --color-fg: #ede5e0;
+  --color-fg-soft: #a89893;
+  --color-border: #3a3338;
+  --color-accent: #b478a0;
+  --color-on-accent: #1c171c;
+  --color-link: #c890b6;
+  --color-link-hover: #dca8ca;
+  --color-link-underline: rgba(180, 120, 160, 0.4);
+  --color-code-bg: #2a232a;
+  --color-code-fg: #b478a0;
+  --color-line: #b478a0;
 }
 
 /* Visual identity refinements */
+
 .site-logo {
-  font-weight: 900;
+  font-weight: 700;
 }
 
 .programa-card {
@@ -99,7 +93,7 @@
 }
 
 .hero h1 {
-  letter-spacing: -0.025em;
+  letter-spacing: -0.015em;
 }
 
 .site-nav a.active {
