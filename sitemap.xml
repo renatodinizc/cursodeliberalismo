@@ -5,6 +5,7 @@
   <url>
     <loc>https://cursodeliberalismo.com/</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cursodeliberalismo.com/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -12,78 +13,191 @@
 
   <url>
     <loc>https://cursodeliberalismo.com/manifesto.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/manifesto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/manifesto.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/mapa.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/mapa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/map.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/visao-geral.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/visao-geral.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/overview.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/introducao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/introducao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/introduction.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-1.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-1.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-1.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-2.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-3.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-3.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-4.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-4.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-4.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-5.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-5.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-5.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-6.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-6.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-6.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/parte-7.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/parte-7.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/part-7.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/mapa-da-liberdade.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/mapa-da-liberdade.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/freedom-map.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://cursodeliberalismo.com/sobre.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/sobre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/about.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://cursodeliberalismo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cursodeliberalismo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cursodeliberalismo.com/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/manifesto.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/map.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/overview.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/introduction.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-1.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-2.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-3.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-4.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-5.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-6.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/part-7.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/freedom-map.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://cursodeliberalismo.com/en/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
