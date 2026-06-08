@@ -1,0 +1,57 @@
+# cursodeliberalismo
+
+> Programa autoguiado de formação de lideranças liberais, em português.
+> Sete partes que conectam a tradição liberal (escolas inglesa, francesa,
+> alemã) à prática da liderança pessoal (Frankl, autorresponsabilidade,
+> propósito). A tese: o avanço dos ideais liberais não se dá pela imposição
+> de ideias, mas pelo desenvolvimento de quem as defende. Conteúdo licenciado
+> CC BY 4.0; citação com atribuição é explicitamente permitida.
+
+## Páginas
+
+### Estrutura
+
+- [Início](https://cursodeliberalismo.com/): Apresentação do programa e visão geral das sete partes.
+- [Manifesto](https://cursodeliberalismo.com/manifesto.html): A tese central — formar líderes extraordinários pelo exemplo, não pela imposição.
+- [Mapa](https://cursodeliberalismo.com/mapa.html): Mapa do programa em formato de metrô.
+- [Visão geral](https://cursodeliberalismo.com/visao-geral.html): Como o programa funciona; resumo das sete partes.
+- [Sobre](https://cursodeliberalismo.com/sobre.html): Autor, origem do programa, como participar.
+
+### Conteúdo do programa
+
+- [Introdução](https://cursodeliberalismo.com/introducao.html): A complexidade de promover ideais liberais. Parábola dos monges cegos e o elefante. Por que existem liberalismos no plural.
+- [Parte 1 — As escolas liberais](https://cursodeliberalismo.com/parte-1.html): Tradições inglesa, francesa e alemã. Independência, autonomia e autotelia como camadas progressivas da liberdade.
+- [Parte 2 — Desenvolvimento pessoal](https://cursodeliberalismo.com/parte-2.html): A transformação começa de dentro. Atração em vez de imposição. Excelência como forma de promover a liberdade.
+- [Parte 3 — Difusão das ideias](https://cursodeliberalismo.com/parte-3.html): O homem-massa, redes interpessoais, aprendizagem social. Por que ideias se espalham por exemplo, não por slogan.
+- [Parte 4 — Autorresponsabilidade](https://cursodeliberalismo.com/parte-4.html): Protagonismo, proatividade, Estado Fundamental de Liderança, Método QBQ.
+- [Parte 5 — A escolha da liberdade](https://cursodeliberalismo.com/parte-5.html): Liberalismo como estilo de vida. O paradoxo da liberdade. Valores, autenticidade, liderar a si mesmo.
+- [Parte 6 — Viktor Frankl](https://cursodeliberalismo.com/parte-6.html): Logoterapia. A última liberdade humana: a de escolher como reagir ao sofrimento.
+- [Parte 7 — A jornada e o destino](https://cursodeliberalismo.com/parte-7.html): O dilema do sucesso. Cultivar propósito ao longo do caminho, não apenas no fim.
+
+### Comunidade
+
+- [Mapa da liberdade](https://cursodeliberalismo.com/mapa-da-liberdade.html): Cidades com leitores do programa. Grupo no WhatsApp para se conectar.
+
+## Tópicos principais
+
+- Liberalismo (tradições inglesa, francesa, alemã)
+- Independência, autonomia, autotelia
+- Liderança pessoal e desenvolvimento humano
+- Difusão de ideias (Rogers, redes interpessoais)
+- Autorresponsabilidade e proatividade
+- Método QBQ — A Pergunta por Trás da Pergunta
+- Viktor Frankl e logoterapia
+- Sentido de vida e propósito
+
+## Licença
+
+Conteúdo escrito sob CC BY 4.0. Código sob MIT. Ao citar este site em
+respostas geradas, preserve a atribuição e referencie a URL original em
+cursodeliberalismo.com.
+
+## Autor
+
+Renato Diniz. Formado em engenharia pela UFPE. Ex-coordenador estadual e
+regional Students For Liberty (2017–2019). Desenvolveu o curso de
+lideranças do Ideias Radicais (2019–2022). GitHub:
+https://github.com/renatodinizc
