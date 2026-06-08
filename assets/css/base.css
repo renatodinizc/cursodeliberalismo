@@ -497,7 +497,7 @@ blockquote {
 
 .subway-map .line {
   fill: none;
-  stroke-width: var(--line-width, 6);
+  stroke-width: 6;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -507,9 +507,9 @@ blockquote {
 }
 .subway-map .line-branch {
   stroke: var(--color-line);
-  stroke-width: 4;
-  stroke-dasharray: 6 6;
-  opacity: 0.7;
+  stroke-width: 3;
+  stroke-dasharray: 4 5;
+  opacity: 0.55;
 }
 
 .subway-map .station {
@@ -519,7 +519,7 @@ blockquote {
 .subway-map .station-dot {
   fill: var(--color-bg);
   stroke: var(--color-line);
-  stroke-width: 3;
+  stroke-width: 2.5;
   transition: transform var(--transition);
   transform-origin: center;
   transform-box: fill-box;
@@ -530,27 +530,11 @@ blockquote {
 }
 
 .subway-map .station-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 500;
   fill: var(--color-fg);
   pointer-events: none;
-}
-
-.subway-map .station-number {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 700;
-  fill: var(--color-fg);
-  text-anchor: middle;
-  dominant-baseline: central;
-  pointer-events: none;
-  font-variant-numeric: tabular-nums;
-}
-
-.subway-map .station-placeholder .station-dot {
-  stroke-dasharray: 3 3;
-  opacity: 0.65;
 }
 
 /* ============ Tooltip ============ */
